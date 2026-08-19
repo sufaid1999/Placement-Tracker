@@ -1,0 +1,7 @@
+{
+  "name": "Placement Tracker",
+  "description": "Exact 4:30 AM wake-up routine, placement subjects tracking, 24-hour cycle timeline, calendar matrix, focus timer sprint, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
